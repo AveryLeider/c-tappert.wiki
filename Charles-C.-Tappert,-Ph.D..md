@@ -25,4 +25,23 @@ B.S. Engineering Sciences, [Swarthmore](http://www.swarthmore.edu/)<br />
 - Director, Pervasive Computing Lab; Supervised three M.S. Theses, thirty Doctoral Dissertations;<br />
 - Teaches Quantum Computing, Machine Learning, Big Data Analytics, Capstone Projects, Emerging IT<br />
 
+### 1993 - 2000
+**U.S. Military Academy, Computer Science Associate Professor**<br />
+- Taught courses in Computer Graphics, Languages, Databases, Capstone Projects, Intro to Computing<br />
 
+### 1990 - 1993
+**SUNY Purchase and Pace University, Adjunct Associate Professor**<br />
+- Taught undergraduate courses in Computer Operating Systems and Data Structures<br />
+
+### 1968 - 1972
+**North Carolina State University, Computer Science Adjunct Assistant Professor**<br />
+- Taught graduate courses in Machine Learning, supervised five M.S. Theses and three Ph.D. Dissertations<br />
+
+## Consulting/Research/Corporate Experience
+
+###1992 - Present
+**Consultant: Wearable and Pen Computing, Handwriting Recognition, Patents**<br />
+- Expert consultant on patent infringement cases re pen computing/handwriting recognition (1997-present)<br />
+- Army Research Labs: Investigated the military potential of wearable computers (summers of 1996-1997)<br />
+- Gave seminars on online handwriting recognition at Apple Computer, Digital Equipment, CIC (1992-93)<br />
+- Improved IBM ThinkWrite handwriting recognizer and added European languages (1992-93, summer 94)<br />
