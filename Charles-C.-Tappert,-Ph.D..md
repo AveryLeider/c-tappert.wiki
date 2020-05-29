@@ -1,3 +1,5 @@
+![C. Tappert](https://raw.githubusercontent.com/AveryLeider/c-tappert/master/tappert.jpg)
+
 Extensive experience in computer science, specializing in artificial intelligence, big data analytics, quantum computing, pattern recognition, machine learning, deep learning, brain modeling, biometrics, pen computing and speech applications, cybersecurity, forensics, and project management. Taught graduate and undergraduate courses, supervised dissertations, and secured government contracts. Over 100 peer reviewed publications in prestigious international journals and conferences.
 
 [Google Scholar Publication Citations](http://scholar.google.com/citations?hl=en&user=6GOycGUAAAAJ&pagesize=100&view_op=list_works)
