@@ -45,3 +45,13 @@ B.S. Engineering Sciences, [Swarthmore](http://www.swarthmore.edu/)<br />
 - Army Research Labs: Investigated the military potential of wearable computers (summers of 1996-1997)<br />
 - Gave seminars on online handwriting recognition at Apple Computer, Digital Equipment, CIC (1992-93)<br />
 - Improved IBM ThinkWrite handwriting recognizer and added European languages (1992-93, summer 94)<br />
+
+### 1972 - 1992
+**Research: IBM Watson Lab: Pen Computing, Speech/Handwriting Recognition**<br />
+- Spearheaded development of ThinkWrite handwriting recognizer in IBM's pen-enabled ThinkPad product<br />
+- Handwriting research project leader: supervised Post-Doctoral, co-op, and summer intern students<br />
+- A founding speech group member, developed systems to recognize discrete words and continuous speech<br />
+
+### 1967 - 1972
+**Research: IBM Systems Division: Speech Recognition and Processing**
+- Secured government contracts, principal investigator on four Rome Air Development Center contracts which led to the creation of the IBM Research Speech Group and IBM's continuous speech recognition systems
