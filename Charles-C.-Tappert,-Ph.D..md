@@ -39,7 +39,7 @@ B.S. Engineering Sciences, [Swarthmore](http://www.swarthmore.edu/)<br />
 
 ## Consulting/Research/Corporate Experience
 
-###1992 - Present
+### 1992 - Present
 **Consultant: Wearable and Pen Computing, Handwriting Recognition, Patents**<br />
 - Expert consultant on patent infringement cases re pen computing/handwriting recognition (1997-present)<br />
 - Army Research Labs: Investigated the military potential of wearable computers (summers of 1996-1997)<br />
