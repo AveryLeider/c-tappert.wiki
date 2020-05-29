@@ -20,5 +20,9 @@ B.S. Engineering Sciences, [Swarthmore](http://www.swarthmore.edu/)
 ## Academic Experience
 
 
+Pace University, Seidenberg School of CSIS, Computer Science Professor <div align="right">2000-present</div>
+  Director, Doctor of Professional Studies (D.P.S.) in Computing Program;
+  Director, Pervasive Computing Lab; Supervised three M.S. Theses, thirty Doctoral Dissertations;
+  Teaches Quantum Computing, Machine Learning, Big Data Analytics, Capstone Projects, Emerging IT
 
 
